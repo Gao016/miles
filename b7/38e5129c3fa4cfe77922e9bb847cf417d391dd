@@ -1,0 +1,18 @@
+miles_plugins/models/qwen3_8_next/ops/ple.py
+  h_1cb976a8ee9067 127-128,136-144,190,221,231,235-251,255,259-281
+scripts/run_qwen3_8_next.py
+  h_1cb976a8ee9067 7,10,29-37,58,124-125,169-171,175
+tests/fast/miles_plugins/models/qwen3_8_next/test_ple_fp8_load.py
+  h_1cb976a8ee9067 1-81
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.3",
+  "base_commit_sha": "b738e5129c3fa4cfe77922e9bb847cf417d391dd",
+  "prompts": {},
+  "humans": {
+    "h_1cb976a8ee9067": {
+      "author": "高畅 <gaochang.gyn@antgroup.com>"
+    }
+  }
+}
